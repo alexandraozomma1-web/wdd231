@@ -225,3 +225,193 @@ body.dark-mode #list-view.active-view {
   color: #091d14;
   border-color: #FEDB2F;
 }
+
+/* Small Screens: 1 column of named areas */
+/* Discover Intro & Visitor Banner */
+.discover-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 1.25rem auto;
+}
+
+.discover-intro h1 {
+  color: var(--primary-color, #091d14);
+  margin-bottom: 0.4rem;
+}
+
+.visit-banner {
+  background-color: #f1f5f9;
+  border-left: 4px solid var(--accent-color, #d4b068);
+  color: var(--primary-color, #091d14);
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+/* Small Screens: 1 column of named grid areas */
+.discover-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "card-1"
+    "card-2"
+    "card-3"
+    "card-4"
+    "card-5"
+    "card-6"
+    "card-7"
+    "card-8";
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+/* Second-frame card look applied consistently to all 8 cards */
+.discover-card {
+  background-color: #ffffff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.discover-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #091d14;
+  border-bottom: 2px solid var(--accent-color, #d4b068);
+  padding-bottom: 0.45rem;
+}
+
+.discover-card figure {
+  margin: 0.25rem auto;
+  width: 100%;
+  max-width: 300px;
+}
+
+.discover-card figure img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+}
+
+.discover-card address {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #1b4d3e;
+}
+
+.discover-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.learn-more-btn {
+  margin-top: auto;
+  width: 100%;
+  background-color: #091d14;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.learn-more-btn:hover {
+  background-color: #1b4d3e;
+}
+
+/* Dark mode support for Discover cards */
+body.dark-mode .discover-card {
+  background-color: #1e2925;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+body.dark-mode .discover-intro h1 {
+  color: #f8fafc;
+}
+
+body.dark-mode .discover-card h2 {
+  color: #f8fafc;
+}
+
+body.dark-mode .discover-card address {
+  color: #FEDB2F;
+}
+
+body.dark-mode .discover-card p {
+  color: #cbd5e1;
+}
+
+body.dark-mode .visit-banner {
+  background-color: #1e2925;
+  color: #f8fafc;
+}
+/* NO HOVER EFFECT ON MOBILE */
+
+/* Learn More Popup Box */
+.discover-modal {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1.5rem;
+  max-width: 440px;
+  width: 90%;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.discover-modal::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.discover-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #d4b068;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.discover-modal-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.discover-modal-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.discover-modal img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0 auto 1rem auto;
+}
+
+body.dark-mode .discover-modal {
+  background-color: #1e2925;
+  color: #f1f5f9;
+  border-color: #334155;
+}
