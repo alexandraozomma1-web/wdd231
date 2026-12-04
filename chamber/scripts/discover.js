@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
     localStorage.setItem("lastVisitDate", currentVisit.toString());
   }
 
-  // 5. Render Cards (Name + Image + Learn More) & Show All Details in Popup
+  // 5. Render Cards (Title + Image + Address + Description + Learn More)
   const gallery = document.getElementById("discover-gallery");
   const modal = document.getElementById("discover-modal");
   const closeBtn = document.getElementById("modal-close");
@@ -73,6 +73,8 @@ document.addEventListener("DOMContentLoaded", () => {
         <figure>
           <img src="${item.image}" alt="${item.alt}" width="300" height="200" loading="lazy">
         </figure>
+        <address>${item.address ?? ""}</address>
+        <p class="card-description">${item.description ?? ""}</p>
         <button class="learn-more-btn" type="button">Learn More</button>
       `;
 
