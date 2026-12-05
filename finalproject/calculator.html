@@ -5,15 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="BTL Energies Vehicle Conversions &amp; Fleet Payback Calculator — compare electric motorcycles, tricycles (keke), and minibuses and estimate conversion recovery time in Nigeria.">
-    <meta name="author" content="Adaugo Alexandra Ozomma">
+        content="BTL Energies EV Conversion &amp; Payback Calculator — compare electric motorcycles, kekes, and minibuses and estimate fleet recovery in Nigeria.">
     <title>Vehicle Conversions &amp; Fleet Payback | BTL Energies</title>
 
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Vehicle Conversions &amp; Fleet Payback | BTL Energies">
     <meta property="og:description"
         content="Compare electric motorcycle, tricycle (keke), and minibus conversions and calculate daily remittance and fleet payback in Nigeria.">
-    <meta property="og:image" content="images/btl-electric-tricycle.webp">
+    <meta property="og:image"
+        content="https://alexandraozomma1-web.github.io/wdd231/finalproject/images/btl-electric-tricycle.webp">
     <meta property="og:url" content="https://alexandraozomma1-web.github.io/wdd231/finalproject/calculator.html">
     <meta property="og:type" content="website">
 
@@ -42,7 +42,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
-        <div class="container header-inner">
+        <div class="btl-wrap header-inner">
             <a class="brand" href="index.html" aria-label="BTL Energies Home">
                 <span class="brand-badge">BTL</span>
                 <span class="brand-text">
@@ -61,7 +61,7 @@
             <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="calculator.html" class="active" aria-current="page">Vehicle Conversions</a></li>
+                    <li><a href="calculator.html" class="is-active" aria-current="page">Vehicle Conversions</a></li>
                     <li><a href="infrastructure.html">Solar Charging Infrastructure</a></li>
                     <li><a href="attributions.html">Attributions</a></li>
                     <li><a href="siteplan.html">Site Plan</a></li>
@@ -71,7 +71,7 @@
     </header>
 
     <section class="hero hero-calc" aria-labelledby="calc-hero-title">
-        <div class="container">
+        <div class="btl-wrap">
             <div class="hero-copy">
                 <!-- <p class="eyebrow">Step 1 · Fleet &amp; Driver Economics</p> -->
                 <h1 id="calc-hero-title">Commercial EV Conversions &amp; Fleet Payback</h1>
@@ -80,8 +80,8 @@
                     maintenance reserves, and how quickly each vehicle recovers its conversion cost.
                 </p>
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="#vehicle-options">Compare Vehicle Options</a>
-                    <a class="btn btn-secondary" href="#conversion-calculator">Calculate Fleet Payback</a>
+                    <a class="btl-btn btl-btn-primary" href="#vehicle-options">Compare Vehicle Options</a>
+                    <a class="btl-btn btl-btn-secondary" href="#conversion-calculator">Calculate Fleet Payback</a>
                 </div>
             </div>
         </div>
@@ -90,7 +90,7 @@
     <main id="main-content">
         <!-- Section 1: What Vehicle Conversion Includes -->
         <section class="section" id="vehicle-options">
-            <div class="container">
+            <div class="btl-wrap">
                 <div class="section-header">
                     <!-- <p class="eyebrow">Step 1 · Vehicle &amp; Fleet Investors</p> -->
                     <h2>What Electric Vehicle Conversion Includes</h2>
@@ -101,8 +101,8 @@
                     </p>
                 </div>
 
-                <div class="card-grid three-col">
-                    <article class="card">
+                <div class="btl-card-grid btl-three-col">
+                    <article class="btl-card">
                         <span class="tag">01 · Vehicle Chassis</span>
                         <h3>Inspect or Source the Chassis</h3>
                         <p>
@@ -111,16 +111,16 @@
                         </p>
                     </article>
 
-                    <article class="card card-featured">
-                        <span class="tag">02 · Technical Partner Kit</span>
+                    <article class="btl-card btl-card-featured">
+                        <span class="tag">Electric Vehicle Kit</span>
                         <h3>Electric Conversion Kit &amp; Fitment</h3>
                         <p>
-                            Our technical partner provides and installs the electric motor, controller, throttle/drive
+                            Our technical team provides and installs the electric motor, controller, throttle/drive
                             linkage, DC-DC converter, wiring harness, and battery pack matched to the vehicle.
                         </p>
                     </article>
 
-                    <article class="card">
+                    <article class="btl-card">
                         <span class="tag">03 · Testing &amp; Ongoing Care</span>
                         <h3>Safety Checks &amp; Maintenance Reserve</h3>
                         <p>
@@ -131,8 +131,8 @@
                 </div>
 
                 <!-- Converted Vehicle Benchmarks with Image Slots -->
-                <div class="card-grid three-col" style="margin-top: 1.5rem;">
-                    <article class="card">
+                <div class="btl-card-grid btl-three-col" style="margin-top: 1.5rem;">
+                    <article class="btl-card">
                         <figure class="vehicle-thumb">
                             <img src="images/btl-electric-motorcycle.webp"
                                 alt="Electric or converted commercial delivery motorcycle" width="480" height="260">
@@ -143,7 +143,7 @@
                             benchmark).</p>
                     </article>
 
-                    <article class="card card-featured">
+                    <article class="btl-card btl-card-featured">
                         <figure class="vehicle-thumb">
                             <img src="images/btl-electric-tricycle.webp"
                                 alt="Electric or converted commercial keke tricycle for passenger and goods transport"
@@ -155,7 +155,7 @@
                             18-hr shift remittance).</p>
                     </article>
 
-                    <article class="card">
+                    <article class="btl-card">
                         <figure class="vehicle-thumb">
                             <img src="images/btl-electric-minibus.webp"
                                 alt="Electric or converted 8-seater commercial minibus" width="480" height="260">
@@ -170,9 +170,9 @@
 
         <!-- Section 2: Interactive Vehicle Conversion Payback Calculator -->
         <section class="section section-alt" id="conversion-calculator">
-            <div class="container">
-                <div class="card-grid two-col">
-                    <form class="card" id="remittance-form">
+            <div class="btl-wrap">
+                <div class="btl-card-grid btl-two-col">
+                    <form class="btl-card" id="remittance-form">
                         <h2>Calculate Vehicle Conversion Payback</h2>
                         <p>Adjust vehicle count, conversion cost, daily driver remittance, daily charging cost, and
                             maintenance %.</p>
@@ -231,10 +231,10 @@
                             <small class="field-hint">30 days = Monday–Sunday commercial schedule.</small>
                         </div>
 
-                        <button type="submit" class="btn btn-primary">Calculate Vehicle Payback</button>
+                        <button type="submit" class="btl-btn btl-btn-primary">Calculate Vehicle Payback</button>
                     </form>
 
-                    <div class="card card-featured" id="recovery-results" aria-live="polite">
+                    <div class="btl-card btl-card-featured" id="recovery-results" aria-live="polite">
                         <h2>Estimated Vehicle Recovery</h2>
                         <p class="result-note">Includes daily charging costs plus your allocated maintenance &amp;
                             repair reserve.</p>
@@ -268,14 +268,15 @@
                             allocate staff and maintenance percentages, and calculate station payback.
                         </p>
                     </div>
-                    <a class="btn btn-primary" href="infrastructure.html">Go to Solar Charging Infrastructure &rarr;</a>
+                    <a class="btl-btn btl-btn-primary" href="infrastructure.html">Go to Solar Charging Infrastructure
+                        &rarr;</a>
                 </div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-grid">
+        <div class="btl-wrap footer-grid">
             <div class="footer-brand">
                 <nav class="footer-links" aria-label="Footer Navigation">
                     <a href="index.html">Home</a>

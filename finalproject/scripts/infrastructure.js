@@ -42,9 +42,9 @@ document.addEventListener('DOMContentLoaded', () => {
     function applyFilterStyles(selectedCategory) {
         filterButtons.forEach((btn) => {
             const isMatch = btn.dataset.filter === selectedCategory;
-            btn.classList.toggle('active', isMatch);
-            btn.classList.toggle('btn-primary', isMatch);
-            btn.classList.toggle('btn-secondary', !isMatch);
+            btn.classList.toggle('is-active', isMatch);
+            btn.classList.toggle('btl-btn-primary', isMatch);
+            btn.classList.toggle('btl-btn-secondary', !isMatch);
         });
     }
 
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setupsGrid.innerHTML = items
             .map(
                 (item) => `
-        <article class="card clickable-card" data-id="${item.id}" tabindex="0" role="button" aria-label="Inspect ${item.name}">
+        <article class="btl-card clickable-card" data-id="${item.id}" tabindex="0" role="button" aria-label="Inspect ${item.name}">
           <span class="tag">${item.category}</span>
           <h3>${item.name}</h3>
           <p class="setup-price"><strong>${formatNaira(item.cost)}</strong></p>

@@ -85,7 +85,7 @@ a {
   color: inherit;
 }
 
-.container {
+.btl-wrap {
   width: min(1120px, 92%);
   margin: 0 auto;
 }
@@ -182,7 +182,7 @@ a {
   background-color: rgba(245, 242, 237, 0.14);
 }
 
-.primary-nav a.active {
+.primary-nav a.is-active {
   background-color: var(--accent-primary);
   color: #FFFFFF;
 }
@@ -208,7 +208,7 @@ a {
 }
 
 /* Buttons */
-.btn {
+.btl-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -223,26 +223,26 @@ a {
   transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.btn:hover {
+.btl-btn:hover {
   transform: translateY(-1px);
 }
 
-.btn-primary {
+.btl-btn-primary {
   background-color: var(--accent-primary);
   color: #FFFFFF;
 }
 
-.btn-primary:hover {
+.btl-btn-primary:hover {
   background-color: var(--accent-hover);
 }
 
-.btn-secondary {
+.btl-btn-secondary {
   background-color: var(--surface-card);
   color: var(--surface-dark);
   border-color: var(--surface-dark);
 }
 
-.btn-secondary:hover {
+.btl-btn-secondary:hover {
   background-color: var(--surface-dark);
   color: var(--text-light);
 }
@@ -335,7 +335,6 @@ a {
   background-position: right center;
 }
 
-
 /* Sections & Cards */
 .section {
   padding: 3rem 0;
@@ -356,13 +355,13 @@ a {
   color: var(--text-muted);
 }
 
-.card-grid {
+.btl-card-grid {
   display: grid;
   gap: 1.35rem;
   align-items: stretch;
 }
 
-.card {
+.btl-card {
   background-color: var(--surface-card);
   border: 1px solid var(--border-soft);
   border-radius: var(--radius-md);
@@ -374,7 +373,7 @@ a {
   min-width: 0;
 }
 
-.card-featured {
+.btl-card-featured {
   border-top: 4px solid var(--accent-border);
 }
 
@@ -556,7 +555,7 @@ a {
   gap: 0.85rem;
 }
 
-.modal-header {
+.btl-modal-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -715,24 +714,4 @@ a {
 .footer-meta {
   font-size: 0.85rem;
   color: #E3DED4;
-}
-
-@media (min-width: 768px) {
-  .footer-grid {
-    grid-template-columns: 1fr auto 1fr;
-    gap: 2rem;
-  }
-
-  .footer-social {
-    align-items: center;
-    text-align: center;
-  }
-
-  .social-icons {
-    justify-content: center;
-  }
-
-  .footer-info {
-    text-align: right;
-  }
 }

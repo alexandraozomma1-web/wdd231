@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const container = document.getElementById('submission-summary');
-    if (!container) return;
+    const summaryEl = document.getElementById('submission-summary');
+    if (!summaryEl) return;
 
     const params = new URLSearchParams(window.location.search);
 
@@ -21,8 +21,16 @@ document.addEventListener('DOMContentLoaded', () => {
         })
         .filter(Boolean);
 
+
+    const escapeHtml = (str) =>
+        str
+            .replaceAll('&', '&amp;')
+            .replaceAll('<', '&lt;')
+            .replaceAll('>', '&gt;');
+
+
     if (!entries.length) {
-        container.innerHTML = `
+        summaryEl.innerHTML = `
       <h3>No Form Parameters Found</h3>
       <p>
         It looks like this page was opened directly without submitted form data. Go to
@@ -32,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
     }
 
-    container.innerHTML = `
+    summaryEl.innerHTML = `
     <h3>Submitted Planning Details</h3>
     <ul class="spec-list results-list">
       ${entries

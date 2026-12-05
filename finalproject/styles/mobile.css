@@ -35,16 +35,16 @@
     gap: 1.5rem;
 }
 
-.hero-actions .btn {
+.hero-actions .btl-btn {
     width: 100%;
 }
 
-.card-grid.three-col,
-.card-grid.two-col {
+.btl-card-grid.btl-three-col,
+.btl-card-grid.btl-two-col {
     grid-template-columns: 1fr;
 }
 
-.callout-banner .btn {
+.callout-banner .btl-btn {
     width: 100%;
 }
 

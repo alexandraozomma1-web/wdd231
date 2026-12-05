@@ -8,27 +8,43 @@
         content="BTL Energies Attributions — credits for visuals, typography, and planning benchmarks used across the platform.">
     <meta name="author" content="Adaugo Alexandra Ozomma">
     <title>Attributions | BTL Energies</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Attributions | BTL Energies">
+    <meta property="og:description"
+        content="Credits for visuals, typography, and planning benchmarks used across the BTL Energies platform.">
+    <meta property="og:image"
+        content="https://alexandraozomma1-web.github.io/wdd231/finalproject/images/btl-hybrid-ev-station.webp">
+    <meta property="og:url" content="https://alexandraozomma1-web.github.io/wdd231/finalproject/attributions.html">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
         rel="stylesheet">
+
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="styles/basefinal.css">
     <link rel="stylesheet" href="styles/mobile.css" media="(max-width: 767px)">
     <link rel="stylesheet" href="styles/desktop.css" media="(min-width: 768px)">
+
+    <!-- JavaScript & Favicon -->
     <script src="scripts/main.js" defer></script>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/btl-favicon-16x16.png">
 </head>
 
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header class="site-header">
-        <div class="container header-inner">
+        <div class="btl-wrap header-inner">
             <a class="brand" href="index.html" aria-label="BTL Energies Home">
                 <span class="brand-badge">BTL</span>
                 <span class="brand-text">
                     <strong>BTL Energies</strong>
-                    <small>Built to Last Energies</small>
+                    <!-- <small>Built to Last Energies</small> -->
                 </span>
             </a>
 
@@ -44,7 +60,7 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="calculator.html">Vehicle Conversions</a></li>
                     <li><a href="infrastructure.html">Solar Charging Infrastructure</a></li>
-                    <li><a href="attributions.html" class="active" aria-current="page">Attributions</a></li>
+                    <li><a href="attributions.html" class="is-active" aria-current="page">Attributions</a></li>
                     <li><a href="siteplan.html">Site Plan</a></li>
                 </ul>
             </nav>
@@ -53,7 +69,7 @@
 
     <main id="main-content">
         <section class="section">
-            <div class="container">
+            <div class="btl-wrap">
                 <div class="section-header">
                     <p class="eyebrow">Credits &amp; Sources</p>
                     <h1>Attributions</h1>
@@ -63,8 +79,8 @@
                     </p>
                 </div>
 
-                <div class="card-grid two-col">
-                    <article class="card">
+                <div class="btl-card-grid btl-two-col">
+                    <article class="btl-card">
                         <span class="tag">Visuals &amp; Media</span>
                         <h2>Images &amp; Illustrations</h2>
                         <ul class="spec-list">
@@ -78,7 +94,7 @@
                         </ul>
                     </article>
 
-                    <article class="card">
+                    <article class="btl-card">
                         <span class="tag">Typography &amp; Benchmarks</span>
                         <h2>Fonts &amp; Modeling Notes</h2>
                         <ul class="spec-list">
@@ -97,9 +113,8 @@
         </section>
     </main>
 
-
     <footer class="site-footer">
-        <div class="container footer-grid">
+        <div class="btl-wrap footer-grid">
             <div class="footer-brand">
                 <nav class="footer-links" aria-label="Footer Navigation">
                     <a href="index.html">Home</a>
