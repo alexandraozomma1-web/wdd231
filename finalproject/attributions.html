@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BTL Energies Attributions — credits for visuals, typography, and planning benchmarks used across the platform.">
+    <meta name="author" content="Adaugo Alexandra Ozomma">
+    <title>Attributions | BTL Energies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/basefinal.css">
+    <link rel="stylesheet" href="styles/mobile.css" media="(max-width: 767px)">
+    <link rel="stylesheet" href="styles/desktop.css" media="(min-width: 768px)">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="BTL Energies Home">
+                <span class="brand-badge">BTL</span>
+                <span class="brand-text">
+                    <strong>BTL Energies</strong>
+                    <small>Built to Last Energies</small>
+                </span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="calculator.html">Vehicle Conversions</a></li>
+                    <li><a href="infrastructure.html">Solar Charging Infrastructure</a></li>
+                    <li><a href="attributions.html" class="active" aria-current="page">Attributions</a></li>
+                    <li><a href="siteplan.html">Site Plan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Credits &amp; Sources</p>
+                    <h1>Attributions</h1>
+                    <p>
+                        A transparent record of the visual assets, typography, and planning benchmarks used in the BTL
+                        Energies platform.
+                    </p>
+                </div>
+
+                <div class="card-grid two-col">
+                    <article class="card">
+                        <span class="tag">Visuals &amp; Media</span>
+                        <h2>Images &amp; Illustrations</h2>
+                        <ul class="spec-list">
+                            <li><strong>Converted Commercial Vehicles:</strong> Concept visuals generated for commercial
+                                motorcycle, keke tricycle, and 8-seater minibus electric conversion cards.</li>
+                            <li><strong>Solar Charging &amp; Swap Hubs:</strong> Concept visuals generated for the
+                                Direct Plug-In Solar Charging Station and Hybrid Battery-Swap Hub.</li>
+                            <li><strong>Hero &amp; Layout Media:</strong> Custom project assets placed under
+                                <code>images/</code> and styled with CSS for responsive display.
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">Typography &amp; Benchmarks</span>
+                        <h2>Fonts &amp; Modeling Notes</h2>
+                        <ul class="spec-list">
+                            <li><strong>Fonts:</strong> <em>Plus Jakarta Sans</em> for headings and <em>Inter</em> for
+                                body copy and calculator labels, loaded via Google Fonts.</li>
+                            <li><strong>Financial &amp; Technical Benchmarks:</strong> Setup figures, daily
+                                remittance/charging assumptions, and percentage expense allocations serve as interactive
+                                modeling baselines and should be updated with final vendor quotes before deployment.
+                            </li>
+                            <li><strong>Author &amp; Course:</strong> Designed and built by Adaugo Alexandra Ozomma for
+                                BTL Energies (WDD 231).</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <nav class="footer-links" aria-label="Footer Navigation">
+                    <a href="index.html">Home</a>
+                    <a href="calculator.html">Vehicle Conversions</a>
+                    <a href="infrastructure.html">Solar Charging Infrastructure</a>
+                    <a href="attributions.html">Attributions</a>
+                    <a href="siteplan.html">Site Plan</a>
+                </nav>
+            </div>
+
+            <div class="footer-social">
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="images/facebook-square.jpg" alt="Facebook" width="36" height="36">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="images/instagram-logo.jpg" alt="Instagram" width="36" height="36">
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
+                        <img src="images/twitter-logo.jpg" alt="X / Twitter" width="36" height="36">
+                    </a>
+                </div>
+                <p class="footer-brand-caption">BTL Energies — Your EV Mobility Partner</p>
+            </div>
+
+            <div class="footer-info">
+                <p class="project-title">WDD 231 Class Project</p>
+                <p class="student-name">Adaugo Alexandra Ozomma</p>
+                <p class="footer-meta">&copy; <span id="current-year">2026</span> BTL Energies</p>
+                <p id="lastModified" class="footer-meta"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="W05 Site Plan for BTL Energies (Built to Last Energies) — solar charging, battery swapping, and commercial electric transport guide in Nigeria.">
+    content="Site Plan for BTL Energies (Built to Last Energies) — solar charging, battery swapping, and commercial electric transport planning in Nigeria.">
   <meta name="author" content="Adaugo Alexandra Ozomma">
   <title>Site Plan | BTL Energies</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,68 +13,45 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet">
+  <link rel="stylesheet" href="styles/basefinal.css">
+  <link rel="stylesheet" href="styles/mobile.css" media="(max-width: 767px)">
+  <link rel="stylesheet" href="styles/desktop.css" media="(min-width: 768px)">
+  <script src="scripts/main.js" defer></script>
   <style>
-    :root {
-      --bg-canvas: #F5F2ED;
-      --surface-dark: #171E36;
-      --surface-card: #FFFFFF;
-      --accent-primary: #C84B28;
-      --text-main: #171E36;
-      --text-light: #F5F2ED;
-      --border-soft: #DCD6CC;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', system-ui, sans-serif;
-      background-color: var(--bg-canvas);
-      color: var(--text-main);
-      line-height: 1.6;
-      padding: 1.5rem 1rem 3rem;
-    }
-
-    header,
-    main,
-    footer {
+    .plan-container {
       max-width: 960px;
       margin: 0 auto;
     }
 
-    header {
+    .plan-banner {
       background-color: var(--surface-dark);
       color: var(--text-light);
       padding: 2rem;
       border-radius: 12px;
-      border-bottom: 5px solid var(--accent-primary);
+      border-bottom: 5px solid var(--accent-border);
       margin-bottom: 1.75rem;
     }
 
-    h1,
-    h2,
-    h3 {
-      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      line-height: 1.25;
+    .plan-banner .plan-kicker {
+      color: #FFD2C4;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
     }
 
-    h1 {
+    .plan-banner h1 {
+      color: var(--text-light);
       font-size: clamp(1.65rem, 3vw, 2.25rem);
-      margin-bottom: 0.5rem;
+      margin: 0.35rem 0 0.5rem;
     }
 
-    h2 {
-      color: var(--surface-dark);
-      font-size: 1.35rem;
-      margin-bottom: 0.75rem;
-      padding-bottom: 0.35rem;
-      border-bottom: 2px solid var(--accent-primary);
+    .plan-banner p:last-child {
+      color: #EAE5DC;
     }
 
-    section {
+    .plan-section {
       background-color: var(--surface-card);
       border: 1px solid var(--border-soft);
       border-radius: 10px;
@@ -83,11 +60,19 @@
       box-shadow: 0 4px 14px rgba(23, 30, 54, 0.06);
     }
 
-    ul {
+    .plan-section h2 {
+      color: var(--surface-dark);
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--accent-primary);
+    }
+
+    .plan-section ul {
       padding-left: 1.25rem;
     }
 
-    li+li {
+    .plan-section li+li {
       margin-top: 0.65rem;
     }
 
@@ -126,7 +111,7 @@
       align-items: start;
     }
 
-    figure {
+    .plan-section figure {
       border: 1px solid var(--border-soft);
       border-radius: 8px;
       padding: 0.75rem;
@@ -139,160 +124,243 @@
       margin: 0 auto;
     }
 
-
-    figure img {
+    .plan-section figure img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 6px;
     }
 
-    figcaption {
+    .plan-section figcaption {
       margin-top: 0.6rem;
       font-size: 0.9rem;
       font-weight: 600;
       text-align: center;
     }
-
-    footer {
-      text-align: center;
-      font-size: 0.9rem;
-      color: var(--text-main);
-      margin-top: 2rem;
-    }
   </style>
 </head>
 
 <body>
-  <header>
-    <p>WDD 231 Final Project — Website Planning Document</p>
-    <h1>BTL Energies — Site Plan</h1>
-    <p>Built to Last Energies | Prepared by Adaugo Alexandra Ozomma</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="BTL Energies Home">
+        <span class="brand-badge">BTL</span>
+        <span class="brand-text">
+          <strong>BTL Energies</strong>
+          <!-- <small>Built to Last Energies</small> -->
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="calculator.html">Vehicle Conversions</a></li>
+          <li><a href="infrastructure.html">Solar Charging Infrastructure</a></li>
+          <li><a href="attributions.html">Attributions</a></li>
+          <li><a href="siteplan.html" class="active" aria-current="page">Site Plan</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- 1. Site Name -->
-    <section>
-      <h2>1. Site Name</h2>
-      <p><strong>BTL Energies</strong> (Built to Last Energies)</p>
-      <p>
-        <strong>Reason for Name:</strong> BTL Energies stands for <strong>Built to Last Energies</strong>. I believe
-        electric mobility is the future here in Nigeria and across Africa because fuel prices keep rising while energy
-        from the sun is free once we harness it—and using that power for transport helps drive small businesses,
-        farmers, and traders every day.
-      </p>
-    </section>
-
-    <!-- 2. Site Purpose -->
-    <section>
-      <h2>2. Site Purpose</h2>
-      <p>
-        BTL Energies helps vehicle owners, small and medium business operators, fleet owners, and clean-energy investors
-        in Nigeria compare petrol and electric transport in plain, simple English. Specifically, the site will:
-      </p>
-      <ul>
-        <li>Show fuel savings and electric running costs for personal and commercial use, including converting an
-          existing motorcycle, keke (around ₦3.5M conversion benchmark), or minibus to electric to support small and
-          medium-scale businesses.</li>
-        <li>Explain how electric fleet owners and purely solar-powered charging station owners support each other,
-          including daily driver remittances (~₦7,000–₦15,000/day) and station charging income.</li>
-        <li>Compare plug-in solar charging against 5-minute battery swapping, estimate how many extra spare batteries
-          are needed, and let visitors tweak numbers to see estimated cash flow and payback time.</li>
-      </ul>
-    </section>
-
-    <!-- 3. Scenarios -->
-    <section>
-      <h2>3. Target Audience Scenarios</h2>
-      <ul>
-        <li>
-          <strong>Scenario 1 — Everyday Use, Fuel Savings &amp; Vehicle Conversion:</strong>
-          "How much does a person or small business save on daily petrol (~₦10k–₦20k/day depending on vehicle type) by
-          using an electric vehicle instead, what does it take to convert an existing keke, motorcycle, or minibus to
-          electric, and how can commercial electric transport help drive small and medium-scale businesses?"
-        </li>
-        <li>
-          <strong>Scenario 2 — Fleet Remittances &amp; Solar Charging Partnership:</strong>
-          "How do electric fleet owners (kekes, motorcycles, or minibuses) and purely solar-powered charging station
-          owners work hand in hand; and how do fleet owners calculate earnings from daily driver remittances
-          (~₦7,000–₦15,000/day) alongside how much station owners can earn from charging?"
-        </li>
-        <li>
-          <strong>Scenario 3 — Plug-In Charging vs. Battery Swapping &amp; Flexible "What-If" Payback:</strong>
-          "What is the difference between plug-in solar charging and battery swapping at a station, how many extra spare
-          batteries do I need, and how can I tweak figures to compare fuel spend against electricity units by vehicle
-          type and see how long it takes to make my money back?"
-        </li>
-      </ul>
-    </section>
-
-    <!-- 4 & 5. Color Schema -->
-    <section>
-      <h2>4. Color Schema &amp; Application</h2>
-      <p>
-        This site plan document applies the selected color palette directly to keep text legible without harsh
-        bright-white glare:
-      </p>
-      <div class="swatch-grid">
-        <div class="swatch">
-          <div class="swatch-block" style="background-color: #F5F2ED; color: #171E36;">#F5F2ED</div>
-          <div class="swatch-info">
-            <strong>Warm Linen Canvas</strong><br>
-            Used for the main page background and wireframe containers for comfortable reading.
-          </div>
-        </div>
-        <div class="swatch">
-          <div class="swatch-block" style="background-color: #171E36; color: #F5F2ED;">#171E36</div>
-          <div class="swatch-info">
-            <strong>Deep Indigo-Navy</strong><br>
-            Used for the header, headings, primary body copy, and dark contrast surfaces.
-          </div>
-        </div>
-        <div class="swatch">
-          <div class="swatch-block" style="background-color: #C84B28; color: #FFFFFF;">#C84B28</div>
-          <div class="swatch-info">
-            <strong>Terracotta Rust Accent</strong><br>
-            Used for the header accent border and section heading underlines to highlight structure.
-          </div>
-        </div>
+  <main id="main-content" class="section">
+    <div class="container plan-container">
+      <div class="plan-banner">
+        <p class="plan-kicker">WDD 231 Final Project — Website Planning Document</p>
+        <h1>BTL Energies — Site Plan</h1>
+        <p>Built to Last Energies | Prepared by Adaugo Alexandra Ozomma</p>
       </div>
-    </section>
 
-    <!-- 6. Typography -->
-    <section>
-      <h2>5. Typography</h2>
-      <ul>
-        <li><strong>Plus Jakarta Sans (600, 700, 800):</strong> Applied to headings (<code>h1</code>, <code>h2</code>,
-          <code>h3</code>) and section titles for clear visual structure.
-        </li>
-        <li><strong>Inter (400, 500, 600, 700):</strong> Applied to body paragraphs, scenario lists, and figure captions
-          for clean everyday readability.</li>
-      </ul>
-    </section>
+      <!-- 1. Site Name -->
+      <section class="plan-section">
+        <h2>1. Site Name</h2>
+        <p><strong>BTL Energies</strong> (Built to Last Energies)</p>
+        <p>
+          <strong>Reason for Name:</strong> BTL Energies stands for <strong>Built to Last Energies</strong>. Electric
+          mobility has strong potential across Nigeria and Africa as fuel costs fluctuate while solar generation offers
+          dependable power for small businesses, traders, farmers, and commercial transport operators.
+        </p>
+      </section>
 
-    <!-- 7. Wireframes -->
-    <section>
-      <h2>6. Home Page Wireframes (Desktop &amp; Mobile)</h2>
-      <p>Desktop and mobile wireframes for the BTL Energies home page:</p>
-      <div class="wireframe-grid">
-        <figure>
-          <img src="images/wireframe-desktop.webp" alt="Desktop wireframe for BTL Energies home page" width="800"
-            height="1200" loading="lazy">
-          <figcaption>Desktop Wireframe</figcaption>
-        </figure>
-        <figure class="mobile-figure">
-          <img src="images/wireframe-mobile.webp" alt="Mobile wireframe for BTL Energies home page" width="390"
-            height="1400" loading="lazy">
-          <img src="images/wireframe-mobile-footer.webp" alt="Mobile wireframe for BTL Energies home page" width="390"
-            height="1400" loading="lazy">
-          <figcaption>Mobile Wireframe</figcaption>
-        </figure>
-      </div>
-    </section>
+      <!-- 2. Site Purpose -->
+      <section class="plan-section">
+        <h2>2. Site Purpose</h2>
+        <p>
+          BTL Energies helps vehicle owners, small and medium business operators, fleet owners, and clean-energy
+          investors compare petrol and electric transport in clear, practical terms:
+        </p>
+        <ul>
+          <li>Show fuel savings and electric running costs for personal and commercial use, including converting an
+            existing motorcycle, keke, or minibus to electric to support small and medium-scale businesses.</li>
+          <li>Explain how electric fleet owners and solar-powered charging station owners support each other, including
+            daily driver remittances and station charging income.</li>
+          <li>Compare plug-in solar charging against fast battery swapping, estimate spare battery counts, and let
+            visitors adjust inputs to view cash flow and payback timelines.</li>
+        </ul>
+      </section>
+
+      <!-- 3. Site Pages & Architecture -->
+      <section class="plan-section">
+        <h2>3. Site Pages &amp; Technical Architecture</h2>
+        <ul>
+          <li><strong><code>index.html</code> (Home):</strong> Overview of BTL Energies, commercial EV conversion and
+            solar charging highlights, and links into calculators and infrastructure modules.</li>
+          <li><strong><code>calculator.html</code> (Vehicle Conversions):</strong> Interactive conversion cost and daily
+            remittance payback calculator for commercial motorcycles, tricycles (keke), and minibuses.</li>
+          <li><strong><code>infrastructure.html</code> (Solar Charging Infrastructure):</strong> Station payback
+            modeling, a 16-item catalog loaded dynamically from <code>data/setups.json</code> with category filtering
+            and <code>&lt;dialog&gt;</code> detail modals, <code>localStorage</code> persistence, and a scenario request
+            form.</li>
+          <li><strong><code>thank-you.html</code> (Submission Confirmation):</strong> Reads submitted form query
+            parameters via <code>URLSearchParams</code> and displays a structured summary.</li>
+          <li><strong><code>attributions.html</code> &amp; <code>siteplan.html</code>:</strong> Resource attributions
+            and documented design, palette, and layout wireframes.</li>
+        </ul>
+      </section>
+
+      <!-- 4. Scenarios -->
+      <section class="plan-section">
+        <h2>4. Target Audience Scenarios</h2>
+        <ul>
+          <li>
+            <strong>Scenario 1 — Everyday Use, Fuel Savings &amp; Vehicle Conversion:</strong>
+            How much does a person or small business save on daily petrol by running an electric vehicle instead, what
+            does converting a keke, motorcycle, or minibus involve, and how does electric transport support daily
+            commercial operations?
+          </li>
+          <li>
+            <strong>Scenario 2 — Fleet Remittances &amp; Solar Charging Partnership:</strong>
+            How do electric fleet owners (kekes, motorcycles, or minibuses) and solar-powered charging stations work
+            together, and how do daily driver remittances compare against station charging revenue?
+          </li>
+          <li>
+            <strong>Scenario 3 — Plug-In Charging vs. Battery Swapping &amp; "What-If" Payback:</strong>
+            How do plug-in solar charging and battery swapping differ at a station, how many spare batteries keep
+            turnaround fast, and how do changes in daily vehicle count or energy tariffs affect payback time?
+          </li>
+        </ul>
+      </section>
+
+      <!-- 5. Color Schema -->
+      <section class="plan-section">
+        <h2>5. Color Schema &amp; Accessibility Contrast</h2>
+        <p>
+          The palette balances warm, low-glare surfaces with accessible text contrast across light cards and dark
+          headers/footers:
+        </p>
+        <div class="swatch-grid">
+          <div class="swatch">
+            <div class="swatch-block" style="background-color: #F5F2ED; color: #171E36;">#F5F2ED</div>
+            <div class="swatch-info">
+              <strong>Warm Linen Canvas</strong><br>
+              Main page background (<code>--bg-canvas</code>) for comfortable reading without harsh white glare.
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-block" style="background-color: #171E36; color: #F5F2ED;">#171E36</div>
+            <div class="swatch-info">
+              <strong>Deep Indigo-Navy</strong><br>
+              Header, footer, callout banners, primary headings, and main body text (<code>--surface-dark</code> /
+              <code>--text-main</code>).
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-block" style="background-color: #8F2B11; color: #FFFFFF;">#8F2B11</div>
+            <div class="swatch-info">
+              <strong>Accessible Rust Accent</strong><br>
+              Primary buttons, active navigation items, prices, and card links (<code>--accent-primary</code>) with
+              high contrast against white and warm linen.
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-block" style="background-color: #8F280B; color: #FFFFFF;">#8F280B</div>
+            <div class="swatch-info">
+              <strong>Deep Accent &amp; Border Pair</strong><br>
+              High-contrast rust tone paired with <code>--accent-border</code> (<code>#C84B28</code>) for borders and
+              <code>#74210C</code> for uppercase labels.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Typography -->
+      <section class="plan-section">
+        <h2>6. Typography</h2>
+        <ul>
+          <li><strong>Plus Jakarta Sans (600, 700, 800):</strong> Applied to headings (<code>h1</code>, <code>h2</code>,
+            <code>h3</code>), buttons, and section eyebrows for clear hierarchy.
+          </li>
+          <li><strong>Inter (400, 500, 600, 700):</strong> Applied to body copy, form labels, specifications, and
+            captions for legible everyday reading.</li>
+        </ul>
+      </section>
+
+      <!-- 7. Home Page Wireframes -->
+      <section class="plan-section">
+        <h2>7. Home Page Wireframes (Desktop &amp; Mobile)</h2>
+        <p>Desktop and mobile wireframes for the BTL Energies home page:</p>
+        <div class="wireframe-grid">
+          <figure>
+            <img src="images/wireframe-desktop.webp" alt="Desktop wireframe for BTL Energies home page" width="800"
+              height="1200" loading="lazy">
+            <figcaption>Desktop Wireframe</figcaption>
+          </figure>
+          <figure class="mobile-figure">
+            <img src="images/wireframe-mobile.webp" alt="Mobile wireframe for BTL Energies home page" width="390"
+              height="1400" loading="lazy">
+            <img src="images/wireframe-mobile-footer.webp" alt="Mobile wireframe footer for BTL Energies home page"
+              width="390" height="1400" loading="lazy">
+            <figcaption>Mobile Wireframe</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 BTL Energies (Built to Last Energies) | Adaugo Alexandra Ozomma | WDD 231</p>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="index.html">Home</a>
+          <a href="calculator.html">Vehicle Conversions</a>
+          <a href="infrastructure.html">Solar Charging Infrastructure</a>
+          <a href="attributions.html">Attributions</a>
+          <a href="siteplan.html">Site Plan</a>
+        </nav>
+      </div>
+
+      <div class="footer-social">
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <img src="images/facebook-square.jpg" alt="Facebook" width="36" height="36">
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="images/instagram-logo.jpg" alt="Instagram" width="36" height="36">
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
+            <img src="images/twitter-logo.jpg" alt="X / Twitter" width="36" height="36">
+          </a>
+        </div>
+        <p class="footer-brand-caption">BTL Energies — Your EV Mobility Partner</p>
+      </div>
+
+      <div class="footer-info">
+        <p class="project-title">WDD 231 Class Project</p>
+        <p class="student-name">Adaugo Alexandra Ozomma</p>
+        <p class="footer-meta">&copy; <span id="current-year">2026</span> BTL Energies</p>
+        <p id="lastModified" class="footer-meta"></p>
+      </div>
+    </div>
   </footer>
 </body>
 

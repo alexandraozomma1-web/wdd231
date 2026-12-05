@@ -1,0 +1,162 @@
+[
+  {
+    "id": "setup-01",
+    "name": "Direct Plug-In Solar Station (5–7 Keke Bays)",
+    "category": "Complete Station",
+    "cost": 42500000,
+    "capacity": "50kWp Solar · 5–7 Vehicles Simultaneously",
+    "summary": "Turnkey off-grid solar charging hub with Type-2/DC charging pedestals, 50kW inverter bank, ~90kWh LiFePO4 storage, earthing, and CCTV.",
+    "details": "Includes 50kWp solar panel array with mounting racks, 5 × 10kW parallel hybrid inverters, 6 × 15kWh LiFePO4 battery packs (~90kWh total), 5–7 Type-2/DC charging bays, heavy-duty cabling/earthing/RCD protection, 2+ wireless solar CCTV cameras, shaded canopy bays, and commissioning.",
+    "realWorldTip": "In real operation, plug-in charging takes time—so midday rush hours can form a queue if 6–8 kekes arrive together. Marking clear bay lanes and staggering shift charge windows keeps traffic moving smoothly."
+  },
+  {
+    "id": "setup-02",
+    "name": "Hybrid Station (Direct Plug-In + Battery Swap Hub)",
+    "category": "Complete Station",
+    "cost": 54000000,
+    "capacity": "50kWp Solar · Plug-In Bays + 10 Spare Swap Packs",
+    "summary": "Combines direct plug-in charging bays with a multi-slot battery swap cabinet and 10 spare keke battery packs for 3–5 minute driver turnarounds.",
+    "details": "Everything in the ₦42.5M Direct Plug-In Station plus 10 spare swappable lithium battery packs (~₦9.5M) and a multi-slot swap charging cabinet & battery management rack (~₦2.0M).",
+    "realWorldTip": "Commercial keke drivers hate losing earning hours at a charger. A 3–5 minute swap keeps drivers on their routes during peak morning and evening rushes while slow plug-in bays top up packs in the background."
+  },
+  {
+    "id": "setup-03",
+    "name": "50kWp Commercial Solar Panel Array & Racking",
+    "category": "Solar & Power",
+    "cost": 14500000,
+    "capacity": "~80 × 620W Tier-1 Panels",
+    "summary": "Primary solar generation canopy providing clean daytime power to charge 5–7 tricycles and replenish station storage.",
+    "details": "Covers ~80 high-efficiency monocrystalline solar panels (~50kWp total), canopy mounting structure, DC combiner boxes, and weather-sealed junction connections.",
+    "realWorldTip": "Dust, harmattan haze, and tree leaves cut solar output faster than most people expect. Scheduling simple morning water/brush panel cleaning and trimming overhanging branches protects daily yield."
+  },
+  {
+    "id": "setup-04",
+    "name": "5 × 10kW Parallel Hybrid Inverters (50kW Bank)",
+    "category": "Solar & Power",
+    "cost": 5500000,
+    "capacity": "50kW Combined Output",
+    "summary": "Five parallel 10kW commercial inverters sharing the 50kW station load cleanly with built-in redundancy.",
+    "details": "Distributes charging and swap-rack loads across five 10kW inverters so a single unit needing service does not shut down the entire station.",
+    "realWorldTip": "Always mount inverters under full shade with good airflow—trapped heat in a closed box during hot afternoons stresses electronics and derates output."
+  },
+  {
+    "id": "setup-05",
+    "name": "Main Station LiFePO4 Battery Bank (~90kWh)",
+    "category": "Storage & Swaps",
+    "cost": 12600000,
+    "capacity": "6 × 15kWh (51.2V 300Ah) Lithium Packs",
+    "summary": "Station energy buffer including the additional 15kWh lithium-ion pack so charging continues smoothly through cloud cover and evening shifts.",
+    "details": "Six 15kWh LiFePO4 packs (~90kWh total) with smart BMS protection to buffer solar generation against heavy rain clouds and evening demand.",
+    "realWorldTip": "Heavy afternoon rain clouds can drop solar generation right when drivers come in. Battery storage bridges those gaps without forcing you to turn away paying riders."
+  },
+  {
+    "id": "setup-06",
+    "name": "Multi-Bay Type-2 / DC Tricycle Chargers (5–7 Bays)",
+    "category": "Charging Hardware",
+    "cost": 4200000,
+    "capacity": "7kW–15kW Output per Bay",
+    "summary": "Weather-resistant outdoor charging pedestals sized specifically for light commercial electric tricycles and motorcycles.",
+    "details": "Provides 5–7 outdoor Type-2/DC charging points with clear status indicators, surge protection, and commercial-grade connectors.",
+    "realWorldTip": "Drivers and attendants handle cables dozens of times a day—using cable retractors/hooks off the ground stops cables from being crushed by wheels or dragged through puddles."
+  },
+  {
+    "id": "setup-07",
+    "name": "Heavy-Duty Cabling, Breakers & Earthing System",
+    "category": "Safety & Civil",
+    "cost": 2500000,
+    "capacity": "Full Station AC/DC Protection",
+    "summary": "Armored DC/AC cables, RCD/RCBO breakers, surge arrestors, and tested copper earth rods.",
+    "details": "Protects personnel, vehicles, and electronics against short circuits, lightning/surge spikes, and ground faults across all 5–7 bays.",
+    "realWorldTip": "Never skimp on earthing and proper breakers—good earthing protects both people and expensive inverters/chargers during storms and electrical faults."
+  },
+  {
+    "id": "setup-08",
+    "name": "Shaded Charging Bays, Civil Prep & Fire Safety",
+    "category": "Safety & Civil",
+    "cost": 2850000,
+    "capacity": "5–7 Marked Bays + Canopy Protection",
+    "summary": "Concrete wheel stops, marked bays, sun/rain protection, electrical/lithium fire extinguishers, and commissioning.",
+    "details": "Prepares the yard with solid concrete pads, wheel stops to protect pedestals, weather shelter, and accessible fire safety gear.",
+    "realWorldTip": "A concrete wheel stop in front of every charger saves you from costly pedestal damage when a tired driver reverses or pulls in slightly too far."
+  },
+  {
+    "id": "setup-09",
+    "name": "Standalone Outdoor Wireless Solar CCTV Security",
+    "category": "Safety & Civil",
+    "cost": 350000,
+    "capacity": "2+ Wireless Cameras + Perimeter Floodlights",
+    "summary": "24/7 off-grid perimeter monitoring covering charging pedestals, inverter cabinets, and parked vehicles.",
+    "details": "Includes at least two standalone outdoor wireless solar CCTV cameras plus security floodlights for night visibility and theft deterrence.",
+    "realWorldTip": "Visible cameras, good night lighting, and clear attendant check-in/out logs deter cable theft and disputes over swapped batteries or parked vehicles."
+  },
+  {
+    "id": "setup-10",
+    "name": "10 Spare Swappable Keke Battery Packs",
+    "category": "Storage & Swaps",
+    "cost": 9500000,
+    "capacity": "10 × Swappable LiFePO4 Packs (~₦950k each)",
+    "summary": "Extra charged battery packs held at the station so drivers swap in 3–5 minutes instead of waiting in line.",
+    "details": "Sized around a 1.0x spare buffer for 10 active swap kekes, with room to scale toward 1.5x during high-demand peak windows.",
+    "realWorldTip": "If you only have 1 battery per driver with zero spares, swapping cannot happen fast—having charged spare packs ready on the rack is what makes fast swap turnaround possible."
+  },
+  {
+    "id": "setup-11",
+    "name": "Multi-Slot Swap Charging Cabinet & BMS Rack",
+    "category": "Charging Hardware",
+    "cost": 2000000,
+    "capacity": "8–12 Simultaneous Pack Slots",
+    "summary": "Ventilated charging locker and rack system that recharges swapped batteries safely between driver visits.",
+    "details": "Organizes swappable packs in ventilated slots with clear charge status so attendants always hand out full, healthy packs.",
+    "realWorldTip": "Labeling each pack and logging swap handoffs prevents a half-charged pack from accidentally going out on a long route."
+  },
+  {
+    "id": "setup-12",
+    "name": "Hardware-Only Lean Starter Bundle (Excl. 50kW Panels)",
+    "category": "Charging Hardware",
+    "cost": 14698450,
+    "capacity": "Batteries + Inverters + Chargers + Cables",
+    "summary": "Core station hardware subtotal (₦7.2M batteries, ₦1.6M inverters, ₦3.40M chargers, ₦2.5M cables) for sites already having solar or power supply.",
+    "details": "Provides the core battery, inverter, charger, and cable hardware when a partner already has an existing solar array or site power infrastructure.",
+    "realWorldTip": "Before choosing a lean hardware bundle, double-check that your existing roof/power source can actually handle simultaneous charging without tripping breakers."
+  },
+  {
+    "id": "setup-13",
+    "name": "AC/DC Distribution Board, Metering & Load Balancer",
+    "category": "Solar & Power",
+    "cost": 1850000,
+    "capacity": "3-Phase / Multi-Bay Energy Metering",
+    "summary": "Tracks solar yield, battery draw, and per-bay charging energy while protecting circuits from overload.",
+    "details": "Includes industrial changeovers, sub-meters, busbars, and automatic load management so bays share power without nuisance trips.",
+    "realWorldTip": "Clear energy sub-metering helps spot a faulty charger or unusual power draw early before it affects multiple vehicles."
+  },
+  {
+    "id": "setup-14",
+    "name": "Battery Rack Ventilation & Thermal Monitoring Kit",
+    "category": "Storage & Swaps",
+    "cost": 750000,
+    "capacity": "Continuous Temp & Airflow Control",
+    "summary": "Exhaust fans, intake vents, and temperature sensors that keep lithium battery racks cool in warm climates.",
+    "details": "Maintains steady airflow around battery modules and swap lockers during high-ambient afternoons and fast-charging cycles.",
+    "realWorldTip": "Keeping lithium packs cool and dry extends cycle life noticeably—heat is one of the fastest ways to wear down battery health."
+  },
+  {
+    "id": "setup-15",
+    "name": "Fast DC Top-Up Pedestal Add-On (Minibus / Fleet Bay)",
+    "category": "Charging Hardware",
+    "cost": 3100000,
+    "capacity": "Higher-Output Commercial Bay",
+    "summary": "Dedicated higher-output charging point for commercial minibuses or priority fleet turnarounds.",
+    "details": "Adds an extra commercial charging bay with reinforced cabling and status indicators for larger electric transport units.",
+    "realWorldTip": "Dedicating one bay to quick fleet turnarounds prevents a slower-charging unit from holding up an entire bay line."
+  },
+  {
+    "id": "setup-16",
+    "name": "Perimeter Gate, Lighting & Attendant Booth Prep",
+    "category": "Safety & Civil",
+    "cost": 1650000,
+    "capacity": "Controlled Entry + Night Floodlighting",
+    "summary": "Secures the charging yard entrance, provides an attendant check-in spot, and lights up night operations.",
+    "details": "Covers controlled vehicle entry/exit, night security floodlights, and basic weather shelter for on-duty station staff.",
+    "realWorldTip": "A single controlled entry and exit point makes it much easier for attendants to manage queues, record daily remittances, and keep the yard orderly."
+  }
+]

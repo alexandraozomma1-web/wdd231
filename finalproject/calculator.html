@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BTL Energies Vehicle Conversions &amp; Fleet Payback Calculator — compare electric motorcycles, tricycles (keke), and minibuses and estimate conversion recovery time in Nigeria.">
+    <meta name="author" content="Adaugo Alexandra Ozomma">
+    <title>Vehicle Conversions &amp; Fleet Payback | BTL Energies</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vehicle Conversions &amp; Fleet Payback | BTL Energies">
+    <meta property="og:description"
+        content="Compare electric motorcycle, tricycle (keke), and minibus conversions and calculate daily remittance and fleet payback in Nigeria.">
+    <meta property="og:image" content="images/btl-electric-tricycle.webp">
+    <meta property="og:url" content="https://alexandraozomma1-web.github.io/wdd231/finalproject/calculator.html">
+    <meta property="og:type" content="website">
+
+    <!-- Preloads -->
+    <link rel="preload" as="image" href="images/btl-electric-tricycle.webp">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/basefinal.css">
+    <link rel="stylesheet" href="styles/mobile.css" media="(max-width: 767px)">
+    <link rel="stylesheet" href="styles/desktop.css" media="(min-width: 768px)">
+
+    <!-- JavaScript & Favicon -->
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/calculator.js" defer></script>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/btl-favicon-16x16.png">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="BTL Energies Home">
+                <span class="brand-badge">BTL</span>
+                <span class="brand-text">
+                    <strong>BTL Energies</strong>
+                    <!-- <small>Built to Last Energies</small> -->
+                </span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="calculator.html" class="active" aria-current="page">Vehicle Conversions</a></li>
+                    <li><a href="infrastructure.html">Solar Charging Infrastructure</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                    <li><a href="siteplan.html">Site Plan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero hero-calc" aria-labelledby="calc-hero-title">
+        <div class="container">
+            <div class="hero-copy">
+                <!-- <p class="eyebrow">Step 1 · Fleet &amp; Driver Economics</p> -->
+                <h1 id="calc-hero-title">Commercial EV Conversions &amp; Fleet Payback</h1>
+                <p class="lead">
+                    Compare electric motorcycles, tricycles (keke), and minibuses—model daily driver remittances,
+                    maintenance reserves, and how quickly each vehicle recovers its conversion cost.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#vehicle-options">Compare Vehicle Options</a>
+                    <a class="btn btn-secondary" href="#conversion-calculator">Calculate Fleet Payback</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <!-- Section 1: What Vehicle Conversion Includes -->
+        <section class="section" id="vehicle-options">
+            <div class="container">
+                <div class="section-header">
+                    <!-- <p class="eyebrow">Step 1 · Vehicle &amp; Fleet Investors</p> -->
+                    <h2>What Electric Vehicle Conversion Includes</h2>
+                    <p>
+                        Converting an existing vehicle starts with a solid chassis, pairs with an electric drive and
+                        battery kit supplied and fitted by our technical partner, and includes testing and charging
+                        access.
+                    </p>
+                </div>
+
+                <div class="card-grid three-col">
+                    <article class="card">
+                        <span class="tag">01 · Vehicle Chassis</span>
+                        <h3>Inspect or Source the Chassis</h3>
+                        <p>
+                            We start with a reliable motorcycle, keke (tricycle), or 8-seater minibus chassis—checking
+                            frame alignment, suspension, brakes, and steering before fitting electric components.
+                        </p>
+                    </article>
+
+                    <article class="card card-featured">
+                        <span class="tag">02 · Technical Partner Kit</span>
+                        <h3>Electric Conversion Kit &amp; Fitment</h3>
+                        <p>
+                            Our technical partner provides and installs the electric motor, controller, throttle/drive
+                            linkage, DC-DC converter, wiring harness, and battery pack matched to the vehicle.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag">03 · Testing &amp; Ongoing Care</span>
+                        <h3>Safety Checks &amp; Maintenance Reserve</h3>
+                        <p>
+                            Every converted vehicle is tested for safe operation and paired with charging/swap support,
+                            while a monthly maintenance percentage covers tires, brakes, and routine repairs.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Converted Vehicle Benchmarks with Image Slots -->
+                <div class="card-grid three-col" style="margin-top: 1.5rem;">
+                    <article class="card">
+                        <figure class="vehicle-thumb">
+                            <img src="images/btl-electric-motorcycle.webp"
+                                alt="Electric or converted commercial delivery motorcycle" width="480" height="260">
+                        </figure>
+                        <span class="tag">Motorcycle Conversion</span>
+                        <h3>₦1,500,000 / vehicle</h3>
+                        <p>Electric drive &amp; battery conversion for delivery and rider bikes (~₦10,000/day petrol
+                            benchmark).</p>
+                    </article>
+
+                    <article class="card card-featured">
+                        <figure class="vehicle-thumb">
+                            <img src="images/btl-electric-tricycle.webp"
+                                alt="Electric or converted commercial keke tricycle for passenger and goods transport"
+                                width="480" height="260">
+                        </figure>
+                        <span class="tag">Tricycle / Keke Conversion</span>
+                        <h3>₦3,500,000 / vehicle</h3>
+                        <p>Full electric conversion for commercial kekes (~₦15,000/day petrol benchmark; ~₦14,000 per
+                            18-hr shift remittance).</p>
+                    </article>
+
+                    <article class="card">
+                        <figure class="vehicle-thumb">
+                            <img src="images/btl-electric-minibus.webp"
+                                alt="Electric or converted 8-seater commercial minibus" width="480" height="260">
+                        </figure>
+                        <span class="tag">8-Seater Minibus Conversion</span>
+                        <h3>₦4,500,000 / vehicle</h3>
+                        <p>High-torque electric conversion for shuttle minibuses (~₦20,000/day petrol benchmark).</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Vehicle Conversion Payback Calculator -->
+        <section class="section section-alt" id="conversion-calculator">
+            <div class="container">
+                <div class="card-grid two-col">
+                    <form class="card" id="remittance-form">
+                        <h2>Calculate Vehicle Conversion Payback</h2>
+                        <p>Adjust vehicle count, conversion cost, daily driver remittance, daily charging cost, and
+                            maintenance %.</p>
+
+                        <div class="form-field">
+                            <label for="vehicle-type">Vehicle Conversion Type</label>
+                            <select id="vehicle-type" name="vehicleType">
+                                <option value="motorcycle" data-cost="1500000" data-petrol="10000" data-remit="7500">
+                                    Motorcycle (₦1,500,000 conversion)</option>
+                                <option value="keke" data-cost="3500000" data-petrol="15000" data-remit="14000"
+                                    selected>Keke / Tricycle (₦3,500,000 conversion)</option>
+                                <option value="minibus" data-cost="4500000" data-petrol="20000" data-remit="18000">
+                                    8-Seater Minibus (₦4,500,000 conversion)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="vehicle-count">Number of Vehicles</label>
+                            <input type="number" id="vehicle-count" name="vehicleCount" value="1" min="1" max="100"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="conversion-cost">Conversion Cost per Vehicle (₦)</label>
+                            <input type="number" id="conversion-cost" name="conversionCost" value="3500000" min="100000"
+                                step="50000" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="daily-remittance">Daily Driver Remittance per Vehicle (₦ / day)</label>
+                            <input type="number" id="daily-remittance" name="dailyRemittance" value="14000" min="0"
+                                step="500" required>
+                            <small class="field-hint">Keke benchmark: ₦14,000 per 18-hour shift (test ₦7,000 to
+                                ₦15,000).</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="daily-charging">Daily Charging / Energy Cost per Vehicle (₦ / day)</label>
+                            <input type="number" id="daily-charging" name="dailyCharging" value="3500" min="0"
+                                step="500" required>
+                            <small class="field-hint">Station charging benchmark: ₦3,500/day per vehicle.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="maintenance-pct">Maintenance &amp; Repair Reserve (% of Remittance)</label>
+                            <input type="number" id="maintenance-pct" name="maintenancePct" value="15" min="0" max="80"
+                                step="1" required>
+                            <small class="field-hint">Allocates a percentage of remittance for tires, brakes, suspension
+                                &amp; unexpected repairs.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="working-days">Active Working Days per Month</label>
+                            <input type="number" id="working-days" name="workingDays" value="30" min="1" max="31"
+                                required>
+                            <small class="field-hint">30 days = Monday–Sunday commercial schedule.</small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Calculate Vehicle Payback</button>
+                    </form>
+
+                    <div class="card card-featured" id="recovery-results" aria-live="polite">
+                        <h2>Estimated Vehicle Recovery</h2>
+                        <p class="result-note">Includes daily charging costs plus your allocated maintenance &amp;
+                            repair reserve.</p>
+
+                        <div class="summary-box">
+                            <p class="summary-label">Estimated Conversion Payback</p>
+                            <p class="summary-value" id="payback-months">--</p>
+                            <p class="summary-sub" id="payback-days">--</p>
+                        </div>
+
+                        <ul class="spec-list results-list">
+                            <li><strong>Total Conversion Investment:</strong> <span id="total-investment">--</span></li>
+                            <li><strong>Monthly Charging Cost (All Vehicles):</strong> <span
+                                    id="monthly-charging">--</span></li>
+                            <li><strong>Monthly Maintenance &amp; Repair Reserve:</strong> <span
+                                    id="monthly-maintenance">--</span></li>
+                            <li><strong>Net Daily Cash Flow (All Vehicles):</strong> <span id="net-daily">--</span></li>
+                            <li><strong>Estimated Monthly Net Inflow:</strong> <span id="net-monthly">--</span></li>
+                            <li><strong>Estimated Monthly Fuel Savings vs. Petrol:</strong> <span
+                                    id="monthly-fuel-savings">--</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Cross-Page Navigation Banner -->
+                <div class="callout-banner">
+                    <div>
+                        <h3>Next Step: Explore Solar Charging Infrastructure</h3>
+                        <p>
+                            See every component needed for a 5–7 tricycle solar charging or hybrid battery-swap station,
+                            allocate staff and maintenance percentages, and calculate station payback.
+                        </p>
+                    </div>
+                    <a class="btn btn-primary" href="infrastructure.html">Go to Solar Charging Infrastructure &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <nav class="footer-links" aria-label="Footer Navigation">
+                    <a href="index.html">Home</a>
+                    <a href="calculator.html">Vehicle Conversions</a>
+                    <a href="infrastructure.html">Solar Charging Infrastructure</a>
+                    <a href="attributions.html">Attributions</a>
+                    <a href="siteplan.html">Site Plan</a>
+                </nav>
+            </div>
+
+            <div class="footer-social">
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="images/facebook-square.jpg" alt="Facebook" width="36" height="36">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="images/instagram-logo.jpg" alt="Instagram" width="36" height="36">
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
+                        <img src="images/twitter-logo.jpg" alt="X / Twitter" width="36" height="36">
+                    </a>
+                </div>
+                <p class="footer-brand-caption">BTL Energies — Your EV Mobility Partner</p>
+            </div>
+
+            <div class="footer-info">
+                <p class="project-title">WDD 231 Class Project</p>
+                <p class="student-name">Adaugo Alexandra Ozomma</p>
+                <p class="footer-meta">&copy; <span id="current-year">2026</span> BTL Energies</p>
+                <p id="lastModified" class="footer-meta"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

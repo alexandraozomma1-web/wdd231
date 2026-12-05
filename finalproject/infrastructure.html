@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="BTL Energies Solar Charging Infrastructure — compare Direct Plug-In vs. Hybrid Battery-Swap stations for 5–7 tricycles, inspect station components, and calculate station payback.">
+    <meta name="author" content="Adaugo Alexandra Ozomma">
+    <title>Solar Charging Infrastructure &amp; Payback | BTL Energies</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Solar Charging Infrastructure &amp; Payback | BTL Energies">
+    <meta property="og:description"
+        content="Compare Direct Plug-In vs. Hybrid Battery-Swap solar stations, inspect station components, and calculate station payback in Nigeria.">
+    <meta property="og:image" content="images/btl-ev-swapping-station.webp">
+    <meta property="og:url" content="https://alexandraozomma1-web.github.io/wdd231/finalproject/infrastructure.html">
+    <meta property="og:type" content="website">
+
+    <!-- Preloads -->
+    <link rel="preload" as="image" href="images/btl-ev-swapping-station.webp">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/basefinal.css">
+    <link rel="stylesheet" href="styles/mobile.css" media="(max-width: 767px)">
+    <link rel="stylesheet" href="styles/desktop.css" media="(min-width: 768px)">
+
+    <!-- JavaScript & Favicon -->
+    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/infrastructure.js"></script>
+    <link rel="icon" type="image/png" sizes="16x16" href="images/btl-favicon-16x16.png">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="BTL Energies Home">
+                <span class="brand-badge">BTL</span>
+                <span class="brand-text">
+                    <strong>BTL Energies</strong>
+                    <!-- <small>Built to Last Energies</small> -->
+                </span>
+            </a>
+
+            <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="calculator.html">Vehicle Conversions</a></li>
+                    <li><a href="infrastructure.html" class="active" aria-current="page">Solar Charging
+                            Infrastructure</a></li>
+                    <li><a href="attributions.html">Attributions</a></li>
+                    <li><a href="siteplan.html">Site Plan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Banner -->
+        <section class="hero hero-infra" aria-labelledby="infra-hero-title">
+            <div class="container">
+                <div class="hero-copy">
+                    <!-- <p class="eyebrow">Step 2 · Charging Station Investors</p> -->
+                    <h1 id="infra-hero-title">Solar Charging Infrastructure for Commercial EVs</h1>
+                    <p class="lead">
+                        Compare a <strong>Direct Plug-In Solar Station</strong> against a <strong>Hybrid Station (Direct
+                            Plug-In + Battery Swapping)</strong>—including every component required, estimated setup
+                        costs, and how fast charging fees pay back your investment.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#components-heading">Explore Station Components</a>
+                        <a class="btn btn-secondary" href="#station-calc-heading">Calculate Station Payback</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Direct Plug-In vs. Hybrid Battery Swap Comparison -->
+        <section class="section" aria-labelledby="station-models-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="station-models-heading">Solar Charging Station Setups (5–7+ Tricycles)</h2>
+                    <p>
+                        Compare a <strong>Direct Plug-In Solar Station</strong> against a <strong>Hybrid Station (Direct
+                            Plug-In + Battery Swapping)</strong>—including every component required, estimated setup
+                        costs, and how fast charging fees pay back your investment.
+                    </p>
+                </div>
+
+                <div class="card-grid two-col">
+                    <article class="card">
+                        <figure class="vehicle-thumb">
+                            <img src="images/btl-ev-charging-station.webp"
+                                alt="BTL Energies Direct Plug-In Solar Charging Station with electric tricycles plugged into charging pedestals"
+                                width="800" height="450">
+                        </figure>
+                        <span class="tag">Option A · Direct Plug-In Station</span>
+                        <h3>~₦42,500,000 Complete Setup</h3>
+                        <p>
+                            Vehicles park in shaded bays and plug directly into Type-2/DC charging pedestals powered by
+                            a 50kW solar canopy and ~90kWh lithium battery bank.
+                        </p>
+                        <ul class="spec-list">
+                            <li><strong>Capacity:</strong> Charges 5–7 tricycles simultaneously</li>
+                            <li><strong>Best for:</strong> Lower upfront cost without extra spare swap batteries</li>
+                            <li><strong>Trade-off:</strong> Vehicles wait at the bay while charging</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-featured">
+                        <figure class="vehicle-thumb">
+                            <img src="images/btl-hybrid-ev-station.webp"
+                                alt="BTL Energies Hybrid Battery Swap Hub and Charging Station with modular swap cabinet and electric tricycles"
+                                width="800" height="450">
+                        </figure>
+                        <span class="tag">Option B · Hybrid (Plug-In + Battery Swap)</span>
+                        <h3>~₦54,000,000 Complete Setup</h3>
+                        <p>
+                            Adds a modular battery-swapping cabinet and 10 spare swappable battery packs (~₦11.5M extra)
+                            so commercial drivers swap in 3–5 minutes and get back on the road.
+                        </p>
+                        <ul class="spec-list">
+                            <li><strong>Spare battery rule:</strong> ~0.5–1.5+ extra packs per active swap vehicle</li>
+                            <li><strong>Best for:</strong> High-traffic commercial routes &amp; fast driver turnarounds
+                            </li>
+                            <li><strong>Advantage:</strong> Serves more vehicles per day than plug-in bays alone</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Filterable Equipment & Setup Breakdown -->
+        <section class="section section-alt" aria-labelledby="components-heading">
+            <div class="container">
+                <div class="section-header">
+                    <p class="eyebrow">Transparent Bill of Materials</p>
+                    <h2 id="components-heading">What Goes Into Setting Up the Station</h2>
+                    <p>
+                        Filter by category and click any item to inspect full specifications, safety gear, and pricing
+                        benchmarks.
+                    </p>
+                </div>
+
+                <div class="filter-bar" role="group" aria-label="Filter station components">
+                    <button type="button" class="btn btn-primary filter-btn active" data-filter="all">All Items</button>
+                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Complete Station">Complete
+                        Stations</button>
+                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Solar & Power">Solar &amp;
+                        Power</button>
+                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Storage & Swaps">Storage
+                        &amp; Swaps</button>
+                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Charging Hardware">Charging
+                        Hardware</button>
+                    <button type="button" class="btn btn-secondary filter-btn" data-filter="Safety & Civil">Safety &amp;
+                        Civil</button>
+                </div>
+
+                <div class="card-grid three-col" id="setups-grid" aria-live="polite">
+                    <!-- Populated dynamically by scripts/infrastructure.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Interactive Solar Charging Station Payback Calculator -->
+        <section class="section" aria-labelledby="station-calc-heading">
+            <div class="container">
+                <div class="section-header">
+                    <!-- <p class="eyebrow">Station Investor Math</p> -->
+                    <h2 id="station-calc-heading">Calculate Solar Charging Station Payback</h2>
+                    <p>
+                        Test Direct Plug-In vs. Hybrid Swap setups, adjust daily vehicles charging/swapping at
+                        <strong>₦3,500/day</strong>, and allocate percentages for staff salaries, station/battery
+                        maintenance, and backup operations.
+                    </p>
+                </div>
+
+                <div class="card-grid two-col">
+                    <form class="card" id="station-form">
+                        <h3>Station Setup &amp; Operating Inputs</h3>
+                        <p>Change any number or percentage below to model realistic station returns.</p>
+
+                        <div class="form-field">
+                            <label for="station-model">Station Setup Type</label>
+                            <select id="station-model" name="stationModel">
+                                <option value="plugin" data-cost="42500000" selected>
+                                    Direct Plug-In Solar Station (~₦42,500,000 complete)
+                                </option>
+                                <option value="hybrid" data-cost="54000000">
+                                    Hybrid Station: Direct Plug-In + Battery Swap (~₦54,000,000 complete)
+                                </option>
+                                <option value="lean" data-cost="14698450">
+                                    Hardware-Only Starter Bundle (~₦14,698,450 excl. 50kW solar array)
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="station-setup-cost">Total Station Setup Investment (₦)</label>
+                            <input type="number" id="station-setup-cost" name="stationSetupCost" value="42500000"
+                                min="500000" step="250000" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="daily-vehicles">Vehicles Charging or Swapping per Day</label>
+                            <input type="number" id="daily-vehicles" name="dailyVehicles" value="20" min="1" max="200"
+                                required>
+                            <small class="field-hint">Example: 15–25+ kekes/vehicles per day across 30 days/month
+                                (Mon–Sun).</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="charge-fee">Daily Charging / Swap Fee per Vehicle (₦ / day)</label>
+                            <input type="number" id="charge-fee" name="chargeFee" value="3500" min="0" step="250"
+                                required>
+                            <small class="field-hint">Default benchmark: ₦3,500 per vehicle per day.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="staff-pct">Staff Salaries Allocation (% of Gross Revenue)</label>
+                            <input type="number" id="staff-pct" name="staffPct" value="20" min="0" max="80" step="1"
+                                required>
+                            <small class="field-hint">Allocates monthly pay for station attendants &amp;
+                                security.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="station-maint-pct">Station &amp; Battery Maintenance Reserve (% of Gross
+                                Revenue)</label>
+                            <input type="number" id="station-maint-pct" name="stationMaintPct" value="10" min="0"
+                                max="80" step="1" required>
+                            <small class="field-hint">Sets aside funds for charger upkeep, inverter servicing &amp;
+                                battery replacement.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="backup-ops-pct">Backup Grid/Fuel &amp; General Ops (% of Gross Revenue)</label>
+                            <input type="number" id="backup-ops-pct" name="backupOpsPct" value="5" min="0" max="80"
+                                step="1" required>
+                            <small class="field-hint">Covers cloudy-day backup top-up, CCTV data &amp;
+                                consumables.</small>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="swap-vehicles">Active Swap Vehicles (Spare Battery Planner)</label>
+                            <input type="number" id="swap-vehicles" name="swapVehicles" value="10" min="0" max="100"
+                                required>
+                            <small class="field-hint">Guide: ~0.5–1.0 extra pack (steady) or ~1.0–1.5+ (peak rush) per
+                                swap vehicle.</small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Calculate Station Payback</button>
+                    </form>
+
+                    <div class="card card-featured" id="station-results" aria-live="polite">
+                        <h3>Estimated Station Recovery</h3>
+                        <p class="result-note">Based on 30 operating days/month (Monday–Sunday) after your allocated
+                            expense percentages.</p>
+
+                        <div class="summary-box">
+                            <p class="summary-label">Estimated Station Payback</p>
+                            <p class="summary-value" id="station-payback-months">--</p>
+                            <p class="summary-sub" id="station-payback-annual">--</p>
+                        </div>
+
+                        <ul class="spec-list results-list">
+                            <li><strong>Total Station Investment:</strong> <span id="station-total-cost">--</span></li>
+                            <li><strong>Monthly Gross Charging Revenue:</strong> <span
+                                    id="station-gross-monthly">--</span></li>
+                            <li><strong>Staff Salaries Reserve:</strong> <span id="station-staff-cost">--</span></li>
+                            <li><strong>Station &amp; Battery Maintenance Reserve:</strong> <span
+                                    id="station-maint-cost">--</span></li>
+                            <li><strong>Backup Power &amp; Ops Reserve:</strong> <span
+                                    id="station-backup-cost">--</span></li>
+                            <li><strong>Estimated Monthly Net Station Cash Flow:</strong> <span
+                                    id="station-net-monthly">--</span></li>
+                            <li><strong>Spare Battery Guide (for Swap Fleet):</strong> <span
+                                    id="spare-battery-guide">--</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Investor / Fleet Inquiry Form (Submits via GET to thank-you.html) -->
+                <div class="card inquiry-box">
+                    <h3>Request a Station &amp; Conversion Scenario Summary</h3>
+
+                    <form action="thank-you.html" method="get" class="inquiry-form" id="station-inquiry-form">
+                        <div class="form-field">
+                            <label for="partner-name">Full Name or Organization</label>
+                            <input type="text" id="partner-name" name="partnerName"
+                                placeholder="e.g., BTL Pilot Partner" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="partner-email">Email Address</label>
+                            <input type="email" id="partner-email" name="partnerEmail" placeholder="name@example.com"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="partner-city">Target City / Route Area</label>
+                            <input type="text" id="partner-city" name="partnerCity"
+                                placeholder="e.g., Abakaliki, Enugu, or Port Harcourt" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="interest-path">Primary Interest</label>
+                            <select id="interest-path" name="interestPath" required>
+                                <option value="">Select an option...</option>
+                                <option value="Direct Plug-In Solar Station (~₦42.5M)">Direct Plug-In Solar Station
+                                    (~₦42.5M)</option>
+                                <option value="Hybrid Station: Plug-In + Battery Swap (~₦54.0M)">Hybrid Station: Plug-In
+                                    + Battery Swap (~₦54.0M)</option>
+                                <option value="Commercial Vehicle Conversions (Motorcycle / Keke / Minibus)">Commercial
+                                    Vehicle Conversions (Motorcycle / Keke / Minibus)</option>
+                                <option value="Combined Station + Fleet Partnership">Combined Station + Fleet
+                                    Partnership</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="estimated-vehicles">Estimated Daily Vehicles</label>
+                            <input type="number" id="estimated-vehicles" name="estimatedVehicles" value="20" min="1"
+                                max="500" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="partner-notes">Additional Notes</label>
+                            <input type="text" id="partner-notes" name="partnerNotes"
+                                placeholder="e.g., Interested in 10 spare swap packs">
+                        </div>
+
+                        <div class="inquiry-actions">
+                            <button type="submit" class="btn btn-primary">Submit Scenario Request</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Cross-Page Navigation Banner -->
+                <div class="callout-banner">
+                    <div>
+                        <h3>Want to Compare the Vehicle Conversion Side?</h3>
+                        <p>
+                            Switch to Vehicle Conversions to see chassis &amp; kit details, daily driver remittances
+                            (₦14,000 per 18-hour keke shift), maintenance percentages, and fleet recovery time.
+                        </p>
+                    </div>
+                    <a class="btn btn-primary" href="calculator.html">&larr; Go to Vehicle Conversions</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Accessible Detail Modal -->
+    <dialog id="setup-modal" class="setup-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <div class="modal-header">
+                <span class="tag" id="modal-category">Category</span>
+                <button type="button" class="btn btn-secondary modal-close" id="modal-close"
+                    aria-label="Close details">Close</button>
+            </div>
+            <h3 id="modal-title">Setup Title</h3>
+            <p class="modal-cost" id="modal-cost">₦0</p>
+            <p class="modal-capacity" id="modal-capacity"></p>
+            <p id="modal-details"></p>
+        </div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <nav class="footer-links" aria-label="Footer Navigation">
+                    <a href="index.html">Home</a>
+                    <a href="calculator.html">Vehicle Conversions</a>
+                    <a href="infrastructure.html">Solar Charging Infrastructure</a>
+                    <a href="attributions.html">Attributions</a>
+                    <a href="siteplan.html">Site Plan</a>
+                </nav>
+            </div>
+
+            <div class="footer-social">
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="images/facebook-square.jpg" alt="Facebook" width="36" height="36">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="images/instagram-logo.jpg" alt="Instagram" width="36" height="36">
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
+                        <img src="images/twitter-logo.jpg" alt="X / Twitter" width="36" height="36">
+                    </a>
+                </div>
+                <p class="footer-brand-caption">BTL Energies — Your EV Mobility Partner</p>
+            </div>
+
+            <div class="footer-info">
+                <p class="project-title">WDD 231 Class Project</p>
+                <p class="student-name">Adaugo Alexandra Ozomma</p>
+                <p class="footer-meta">&copy; <span id="current-year">2026</span> BTL Energies</p>
+                <p id="lastModified" class="footer-meta"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
