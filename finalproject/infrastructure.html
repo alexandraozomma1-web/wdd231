@@ -18,15 +18,15 @@
     <meta property="og:url" content="https://alexandraozomma1-web.github.io/wdd231/finalproject/infrastructure.html">
     <meta property="og:type" content="website">
 
-    <!-- Preloads -->
-    <link rel="preload" as="image" href="images/btl-ev-swapping-station.webp">
+   <!-- Preloads -->
+    <link rel="preload" as="image" href="images/btl-ev-swapping-station.webp" fetchpriority="high">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="styles/basefinal.css">
@@ -48,7 +48,6 @@
                 <span class="brand-badge">BTL</span>
                 <span class="brand-text">
                     <strong>BTL Energies</strong>
-                    <!-- <small>Built to Last Energies</small> -->
                 </span>
             </a>
 
