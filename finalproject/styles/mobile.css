@@ -1,53 +1,51 @@
-/* Mobile Layout (max-width: 767px) */
-.nav-toggle {
-    display: flex;
-}
+@media (max-width: 767px) {
+    .nav-toggle {
+        display: flex;
+    }
 
-.header-inner {
-    flex-wrap: wrap;
-}
+    .header-inner {
+        flex-wrap: wrap;
+    }
 
-.primary-nav {
-    display: none;
-    width: 100%;
-    padding-top: 0.75rem;
-    border-top: 1px solid rgba(245, 242, 237, 0.2);
-}
+    .primary-nav {
+        display: none;
+        width: 100%;
+        padding-top: 0.75rem;
+        border-top: 1px solid rgba(245, 242, 237, 0.2);
+    }
 
-.primary-nav.open {
-    display: block;
-}
+    .primary-nav.open {
+        display: block;
+    }
 
-.primary-nav ul {
-    flex-direction: column;
-    gap: 0.35rem;
-}
+    .primary-nav ul {
+        flex-direction: column;
+        gap: 0.35rem;
+    }
 
-.primary-nav a {
-    display: block;
-    width: 100%;
-    padding: 0.75rem 0.9rem;
-}
+    .primary-nav a {
+        display: block;
+        width: 100%;
+        padding: 0.75rem 0.9rem;
+    }
 
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-}
+    .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
 
-.hero-actions .btl-btn {
-    width: 100%;
-}
+    .hero-actions .btl-btn,
+    .callout-banner .btl-btn {
+        width: 100%;
+    }
 
-.btl-card-grid.btl-three-col,
-.btl-card-grid.btl-two-col {
-    grid-template-columns: 1fr;
-}
+    .btl-card-grid.btl-three-col,
+    .btl-card-grid.btl-two-col {
+        grid-template-columns: 1fr;
+    }
 
-.callout-banner .btl-btn {
-    width: 100%;
-}
-
-.footer-info {
-    text-align: left;
+    .footer-info {
+        text-align: left;
+    }
 }

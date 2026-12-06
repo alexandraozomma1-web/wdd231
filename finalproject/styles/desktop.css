@@ -1,31 +1,32 @@
-/* Desktop & Tablet Layout (min-width: 768px) */
-.hero-grid {
-    display: block;
-    max-width: 680px;
-}
+@media (min-width: 768px) {
+    .hero-grid {
+        display: block;
+        max-width: 680px;
+    }
 
-.btl-card-grid.btl-two-col {
-    grid-template-columns: repeat(2, 1fr);
-}
+    .btl-card-grid.btl-two-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
 
-.btl-card-grid.btl-three-col {
-    grid-template-columns: repeat(3, 1fr);
-}
+    .btl-card-grid.btl-three-col {
+        grid-template-columns: repeat(3, 1fr);
+    }
 
-.footer-grid {
-    grid-template-columns: 1fr auto 1fr;
-    gap: 2rem;
-}
+    .footer-grid {
+        grid-template-columns: 1fr auto 1fr;
+        gap: 2rem;
+    }
 
-.footer-social {
-    align-items: center;
-    text-align: center;
-}
+    .footer-social {
+        align-items: center;
+        text-align: center;
+    }
 
-.social-icons {
-    justify-content: center;
-}
+    .social-icons {
+        justify-content: center;
+    }
 
-.footer-info {
-    text-align: right;
+    .footer-info {
+        text-align: right;
+    }
 }
