@@ -1,3 +1,4 @@
+/* mobile.css */
 @media (max-width: 767px) {
     .nav-toggle {
         display: flex;
@@ -29,7 +30,7 @@
         padding: 0.75rem 0.9rem;
     }
 
-    .hero-grid {
+    .btl-hero-layout {
         display: grid;
         grid-template-columns: 1fr;
         gap: 1.5rem;
