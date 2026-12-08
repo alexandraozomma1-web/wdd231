@@ -535,6 +535,7 @@ a {
 
 /* BTL Dialog */
 .btl-setup-modal {
+  margin: auto;
   border: none;
   border-radius: 12px;
   padding: 0;
