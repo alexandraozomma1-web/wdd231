@@ -207,8 +207,8 @@ a {
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-/* Buttons */
-.btl-btn {
+/* Action Buttons */
+.btl-action {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -223,26 +223,26 @@ a {
   transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.btl-btn:hover {
+.btl-action:hover {
   transform: translateY(-1px);
 }
 
-.btl-btn-primary {
+.btl-action-primary {
   background-color: var(--accent-primary);
   color: #FFFFFF;
 }
 
-.btl-btn-primary:hover {
+.btl-action-primary:hover {
   background-color: var(--accent-hover);
 }
 
-.btl-btn-secondary {
+.btl-action-secondary {
   background-color: var(--surface-card);
   color: var(--surface-dark);
   border-color: var(--surface-dark);
 }
 
-.btl-btn-secondary:hover {
+.btl-action-secondary:hover {
   background-color: var(--surface-dark);
   color: var(--text-light);
 }
@@ -335,7 +335,7 @@ a {
   background-position: right center;
 }
 
-/* Sections & Cards */
+/* Sections & Tiles */
 .section {
   padding: 3rem 0;
 }
@@ -355,13 +355,13 @@ a {
   color: var(--text-muted);
 }
 
-.btl-card-grid {
+.btl-tile-grid {
   display: grid;
   gap: 1.35rem;
   align-items: stretch;
 }
 
-.btl-card {
+.btl-tile {
   background-color: var(--surface-card);
   border: 1px solid var(--border-soft);
   border-radius: var(--radius-md);
@@ -373,7 +373,7 @@ a {
   min-width: 0;
 }
 
-.btl-card-featured {
+.btl-tile-featured {
   border-top: 4px solid var(--accent-border);
 }
 
@@ -511,7 +511,7 @@ a {
   object-fit: cover;
 }
 
-/* Filter Bar & Dynamic Setup Cards */
+/* Filter Bar & Dynamic Setup Tiles */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -580,20 +580,20 @@ a {
   margin-top: 1.5rem;
 }
 
-.clickable-card {
+.clickable-tile {
   cursor: pointer;
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
-.clickable-card:hover,
-.clickable-card:focus-visible {
+.clickable-tile:hover,
+.clickable-tile:focus-visible {
   transform: translateY(-2px);
   border-color: var(--accent-primary);
   box-shadow: 0 10px 24px rgba(23, 30, 54, 0.12);
   outline: none;
 }
 
-.card-cta-link {
+.tile-cta-link {
   margin-top: auto;
   font-size: 0.9rem;
   font-weight: 700;

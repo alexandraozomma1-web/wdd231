@@ -43,8 +43,8 @@ document.addEventListener('DOMContentLoaded', () => {
         filterButtons.forEach((btn) => {
             const isMatch = btn.dataset.filter === selectedCategory;
             btn.classList.toggle('is-active', isMatch);
-            btn.classList.toggle('btl-btn-primary', isMatch);
-            btn.classList.toggle('btl-btn-secondary', !isMatch);
+            btn.classList.toggle('btl-action-primary', isMatch);
+            btn.classList.toggle('btl-action-secondary', !isMatch);
         });
     }
 
@@ -59,13 +59,13 @@ document.addEventListener('DOMContentLoaded', () => {
         setupsGrid.innerHTML = items
             .map(
                 (item) => `
-        <article class="btl-card clickable-card" data-id="${item.id}" tabindex="0" role="button" aria-label="Inspect ${item.name}">
+        <article class="btl-tile clickable-tile" data-id="${item.id}" tabindex="0" role="button" aria-label="Inspect ${item.name}">
           <span class="tag">${item.category}</span>
           <h3>${item.name}</h3>
           <p class="setup-price"><strong>${formatNaira(item.cost)}</strong></p>
           <p class="setup-cap">${item.capacity}</p>
           <p>${item.summary}</p>
-          <span class="card-cta-link">Click box for real-life notes &amp; specs &rarr;</span>
+          <span class="tile-cta-link">Click box for real-life notes &amp; specs &rarr;</span>
         </article>
       `
             )
@@ -156,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (setupsGrid) {
         setupsGrid.addEventListener('click', (event) => {
-            const card = event.target.closest('.clickable-card');
+            const card = event.target.closest('.clickable-tile');
             if (!card) return;
             const item = allSetups.find((entry) => entry.id === card.dataset.id);
             openSetupModal(item);
@@ -164,7 +164,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         setupsGrid.addEventListener('keydown', (event) => {
             if (event.key !== 'Enter' && event.key !== ' ') return;
-            const card = event.target.closest('.clickable-card');
+            const card = event.target.closest('.clickable-tile');
             if (!card) return;
             event.preventDefault();
             const item = allSetups.find((entry) => entry.id === card.dataset.id);

@@ -20,11 +20,11 @@
         max-width: 680px;
     }
 
-    .btl-card-grid.btl-two-col {
+    .btl-tile-grid.btl-two-col {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .btl-card-grid.btl-three-col {
+    .btl-tile-grid.btl-three-col {
         grid-template-columns: repeat(3, 1fr);
     }
 
