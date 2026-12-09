@@ -1,5 +1,20 @@
 /* desktop.css */
 @media (min-width: 768px) {
+    .brand-text strong {
+        white-space: nowrap;
+    }
+
+    .primary-nav ul {
+        flex-wrap: nowrap;
+        gap: 0.35rem;
+    }
+
+    .primary-nav a {
+        font-size: 0.86rem;
+        padding: 0.48rem 0.62rem;
+        white-space: nowrap;
+    }
+
     .btl-hero-layout {
         display: block;
         max-width: 680px;

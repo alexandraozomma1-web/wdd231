@@ -61,9 +61,11 @@
             <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
                 <ul>
                     <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
                     <li><a href="calculator.html">Vehicle Conversions</a></li>
                     <li><a href="infrastructure.html" class="is-active" aria-current="page">Solar Charging
                             Infrastructure</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
                     <li><a href="attributions.html">Attributions</a></li>
                     <li><a href="siteplan.html">Site Plan</a></li>
                 </ul>
@@ -76,7 +78,6 @@
         <section class="hero hero-infra" aria-labelledby="infra-hero-title">
             <div class="btl-wrap">
                 <div class="hero-copy">
-                    <!-- <p class="eyebrow">Step 2 · Charging Station Investors</p> -->
                     <h1 id="infra-hero-title">Solar Charging Infrastructure for Commercial EVs</h1>
                     <p class="lead">
                         Compare a <strong>Direct Plug-In Solar Station</strong> against a <strong>Hybrid Station (Direct
@@ -188,7 +189,6 @@
         <section class="section" aria-labelledby="station-calc-heading">
             <div class="btl-wrap">
                 <div class="section-header">
-                    <!-- <p class="eyebrow">Station Investor Math</p> -->
                     <h2 id="station-calc-heading">Calculate Solar Charging Station Payback</h2>
                     <p>
                         Test Direct Plug-In vs. Hybrid Swap setups, adjust daily vehicles charging/swapping at
@@ -302,79 +302,25 @@
                     </div>
                 </div>
 
-                <!-- Investor / Fleet Inquiry Form (Submits via GET to thank-you.html) -->
-                <div class="btl-card inquiry-box">
-                    <h3>Request a Station &amp; Conversion Scenario Summary</h3>
-
-                    <form action="thank-you.html" method="get" class="inquiry-form" id="station-inquiry-form">
-                        <div class="form-field">
-                            <label for="partner-name">Full Name or Organization</label>
-                            <input type="text" id="partner-name" name="partnerName"
-                                placeholder="e.g., BTL Pilot Partner" required>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="partner-email">Email Address</label>
-                            <input type="email" id="partner-email" name="partnerEmail" placeholder="name@example.com"
-                                required>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="partner-city">Target City / Route Area</label>
-                            <input type="text" id="partner-city" name="partnerCity"
-                                placeholder="e.g., Abakaliki, Enugu, or Port Harcourt" required>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="interest-path">Primary Interest</label>
-                            <select id="interest-path" name="interestPath" required>
-                                <option value="">Select an option...</option>
-                                <option value="Direct Plug-In Solar Station (~₦42.5M)">Direct Plug-In Solar Station
-                                    (~₦42.5M)</option>
-                                <option value="Hybrid Station: Plug-In + Battery Swap (~₦54.0M)">Hybrid Station: Plug-In
-                                    + Battery Swap (~₦54.0M)</option>
-                                <option value="Commercial Vehicle Conversions (Motorcycle / Keke / Minibus)">Commercial
-                                    Vehicle Conversions (Motorcycle / Keke / Minibus)</option>
-                                <option value="Combined Station + Fleet Partnership">Combined Station + Fleet
-                                    Partnership</option>
-                            </select>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="estimated-vehicles">Estimated Daily Vehicles</label>
-                            <input type="number" id="estimated-vehicles" name="estimatedVehicles" value="20" min="1"
-                                max="500" required>
-                        </div>
-
-                        <div class="form-field">
-                            <label for="partner-notes">Additional Notes</label>
-                            <input type="text" id="partner-notes" name="partnerNotes"
-                                placeholder="e.g., Interested in 10 spare swap packs">
-                        </div>
-
-                        <div class="inquiry-actions">
-                            <button type="submit" class="btl-btn btl-btn-primary">Submit Scenario Request</button>
-                        </div>
-                    </form>
-                </div>
-
                 <!-- Cross-Page Navigation Banner -->
                 <div class="callout-banner">
                     <div>
-                        <h3>Want to Compare the Vehicle Conversion Side?</h3>
+                        <h3>Ready to Request a Conversion or Station Setup?</h3>
                         <p>
-                            Switch to Vehicle Conversions to see chassis &amp; kit details, daily driver remittances
-                            (₦14,000 per 18-hour keke shift), maintenance percentages, and fleet recovery time.
+                            Compare EV conversion numbers on Vehicle Conversions, or head to Contact Us to submit a
+                            conversion or station inquiry and view hub directions.
                         </p>
                     </div>
-                    <a class="btl-btn btl-btn-primary" href="calculator.html">&larr; Go to Vehicle Conversions</a>
+                    <div class="hero-actions">
+                        <a class="btl-btn btl-btn-primary" href="contact.html">Request Conversion or Station Info</a>
+                        <a class="btl-btn btl-btn-secondary" href="calculator.html">&larr; Go to Vehicle Conversions</a>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
     <!-- Accessible Detail Modal -->
-  <!-- Accessible Detail Modal -->
     <dialog id="setup-modal" class="btl-setup-modal" aria-labelledby="modal-title">
         <div class="btl-modal-inner">
             <div class="btl-modal-header">
@@ -394,8 +340,10 @@
             <div class="footer-brand">
                 <nav class="footer-links" aria-label="Footer Navigation">
                     <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
                     <a href="calculator.html">Vehicle Conversions</a>
                     <a href="infrastructure.html">Solar Charging Infrastructure</a>
+                    <a href="contact.html">Contact Us</a>
                     <a href="attributions.html">Attributions</a>
                     <a href="siteplan.html">Site Plan</a>
                 </nav>
