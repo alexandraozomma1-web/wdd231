@@ -29,7 +29,10 @@ html {
   scroll-behavior: smooth;
 }
 
+
 body {
+  margin: 0;
+  padding: 0;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background-color: var(--bg-canvas);
   color: var(--text-main);
@@ -85,9 +88,11 @@ a {
 }
 
 .btl-wrap {
-  width: min(1120px, 92%);
+  width: min(1200px, 100%);
   margin: 0 auto;
+  padding-inline: 1.5rem;
 }
+
 
 /* Accessibility Skip Link */
 .skip-link {

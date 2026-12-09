@@ -6,7 +6,7 @@
 
     /* Display horizontal navigation */
     nav {
-        display: block !important;
+        display: block;
         width: auto;
         flex-basis: auto;
     }
