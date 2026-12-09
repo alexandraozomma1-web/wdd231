@@ -18,7 +18,6 @@
   --shadow-card: 0 6px 18px rgba(23, 30, 54, 0.08);
 }
 
-*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -133,7 +132,7 @@ a {
   color: var(--text-light);
 }
 
-.brand-badge {
+.brand-mark {
   background-color: var(--accent-primary);
   color: #FFFFFF;
   font-family: 'Plus Jakarta Sans', sans-serif;
