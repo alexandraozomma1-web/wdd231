@@ -4,13 +4,10 @@
   --surface-dark: #171E36;
   --surface-card: #FFFFFF;
   --accent-primary: #8F2B11;
-  /* High-contrast rust (~6.4:1 on linen, ~7.1:1 on white) */
   --accent-hover: #74210C;
   --accent-border: #C84B28;
-  /* Warm terracotta for decorative borders/accents */
   --text-main: #171E36;
   --text-muted: #3B4259;
-  /* Passes AA/AAA contrast on #F5F2ED, #EAE4DA, and #FFFFFF */
   --text-light: #F5F2ED;
   --border-soft: #DCD6CC;
   --radius-md: 10px;
@@ -18,7 +15,8 @@
   --shadow-card: 0 6px 18px rgba(23, 30, 54, 0.08);
 }
 
-* *::before,
+*,
+*::before,
 *::after {
   box-sizing: border-box;
   margin: 0;
@@ -32,10 +30,7 @@ body {
   scroll-behavior: smooth;
 }
 
-
 body {
-  margin: 0;
-  padding: 0;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background-color: var(--bg-canvas);
   color: var(--text-main);
@@ -86,19 +81,12 @@ p+p {
   margin-top: 0.85rem;
 }
 
-.btl-tile a {
-  color: inherit;
-}
-
-
-
 .btl-wrap {
   width: min(1120px, 92%);
   max-width: 100%;
   margin: 0 auto;
   padding-inline: 1rem;
 }
-
 
 .btl-tile-grid {
   display: grid;
@@ -108,8 +96,20 @@ p+p {
 }
 
 .btl-tile {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
   min-width: 0;
   max-width: 100%;
+}
+
+.btl-tile a {
+  color: inherit;
 }
 
 /* Accessibility Skip Link */
@@ -342,7 +342,7 @@ p+p {
   text-align: center;
 }
 
-/* Page-specific hero modifiers (leaves index.html .hero untouched) */
+/* Page-specific hero modifiers */
 .hero-infra {
   background-image:
     linear-gradient(90deg, rgba(23, 30, 54, 0.9) 0%, rgba(23, 30, 54, 0.72) 48%, rgba(23, 30, 54, 0.25) 100%),
@@ -375,25 +375,6 @@ p+p {
 
 .section-header p:last-child {
   color: var(--text-muted);
-}
-
-.btl-tile-grid {
-  display: grid;
-  gap: 1.35rem;
-  align-items: stretch;
-  min-width: 0;
-}
-
-.btl-tile {
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-soft);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
-  box-shadow: var(--shadow-card);
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  min-width: 0;
 }
 
 .btl-tile-featured {
@@ -554,7 +535,6 @@ p+p {
   font-weight: 600;
   color: var(--text-muted);
 }
-
 
 /* BTL Dialog */
 .btl-setup-modal {
@@ -744,7 +724,6 @@ p+p {
   font-size: 0.85rem;
   color: #E3DED4;
 }
-
 
 /* Site Plan Page */
 .plan-container {
